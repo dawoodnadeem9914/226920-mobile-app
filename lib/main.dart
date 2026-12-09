@@ -1,26 +1,41 @@
 import "package:flutter/material.dart";
+import 'package:firstdemoproject/screen/home.dart';
 
-void main(){
-  runApp(const StatelessEXP());
+void main() {
+  runApp(const MainPage());
 }
 
-//"statelesswidget" means that it wont do anything except for rendering
-class StatelessEXP extends StatelessWidget{
-  const StatelessEXP({super.key})
+class MainPage extends StatefulWidget {
+  const MainPage({super.key});
 
-  //widget = a type (like integer)
   @override
-  Widget build (BuildContext context){
-    return const MaterialApp(home: Scaffold(
-      appBar: AppBar(
-        Leading: 
-          IconButton(
-            onPressed:() {},
-            icon: const Icon(Icons.menu)), //icon button
-            title: const Center(child: Text("My First App")),
-      ),//APpbar
-      body: Text ("this is a dummy"),
-    ),//scaffold
+  State<MainPage> createState() => _MainPageState();
+}
+
+class _MainPageState extends State<MainPage> {
+  ThemeMode _themeMode = ThemeMode.light;
+
+  void _toggleTheme() {
+    setState(() {
+      if (_themeMode == ThemeMode.light) {
+        _themeMode = ThemeMode.dark;
+      } else {
+        _themeMode = ThemeMode.light;
+      }
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData.light(),
+      darkTheme: ThemeData.dark(),
+      themeMode: _themeMode,
+      home: Home(
+        isDarkMode: _themeMode == ThemeMode.dark,
+        onToggleTheme: _toggleTheme,
+      ),
     );
   }
 }
