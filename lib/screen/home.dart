@@ -1,6 +1,7 @@
 import "package:flutter/material.dart";
 import 'package:firstdemoproject/block.dart';
 import 'package:firstdemoproject/component/mood_selector.dart';
+import 'package:firstdemoproject/screen/about.dart';
 
 class Home extends StatelessWidget {
   final bool isDarkMode;
@@ -62,6 +63,18 @@ class Home extends StatelessWidget {
               ),
               const SizedBox(height: 10),
               const MoodSelector(),
+              const SizedBox(height: 10),
+
+              // Opens the About Me page
+              ElevatedButton(
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => const About()),
+                  );
+                },
+                child: const Text("About Me"),
+              ),
               const SizedBox(height: 10),
 
               Container(
