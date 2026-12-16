@@ -44,7 +44,7 @@ class Home extends StatelessWidget {
               const SizedBox(height: 40),
               ClipOval(
                 child: Image.asset(
-                  'assets/images/stailvell.png',
+                  'assets/images/dawood.png',
                   width: 200,
                   height: 200,
                   fit: BoxFit.cover,
@@ -52,7 +52,7 @@ class Home extends StatelessWidget {
               ),
               const SizedBox(height: 30),
               const Text(
-                "Li ZiMing",
+                "Dawood Nadeem",
                 style: TextStyle(
                   color: Color.fromARGB(255, 6, 6, 97),
                   fontSize: 28,
@@ -97,21 +97,21 @@ class Home extends StatelessWidget {
                   children: [
                     Expanded(
                       child: Block(
-                        "assets/images/stailvell.png",
+                        "assets/images/dawood.png",
                         "random image",
                         colours: Colors.green,
                       ),
                     ),
                     Expanded(
                       child: Block(
-                        "assets/images/stailvell.png",
+                        "assets/images/dawood.png",
                         "random image",
                         colours: Colors.blue,
                       ),
                     ),
                     Expanded(
                       child: Block(
-                        "assets/images/stailvell.png",
+                        "assets/images/dawood.png",
                         "random image",
                         colours: Colors.red,
                       ),

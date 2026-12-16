@@ -63,7 +63,7 @@ flutter:
 
   # Application image used in the home screen.
   assets:
-    - assets/images/stailvell.png
+    - assets/images/dawood.png
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
