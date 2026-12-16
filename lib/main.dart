@@ -1,5 +1,5 @@
 import "package:flutter/material.dart";
-import 'package:firstdemoproject/screen/home.dart';
+import 'package:firstdemoproject/screen/main_navigation.dart';
 
 void main() {
   runApp(const MainPage());
@@ -32,7 +32,7 @@ class _MainPageState extends State<MainPage> {
       theme: ThemeData.light(),
       darkTheme: ThemeData.dark(),
       themeMode: _themeMode,
-      home: Home(
+      home: MainNavigation(
         isDarkMode: _themeMode == ThemeMode.dark,
         onToggleTheme: _toggleTheme,
       ),
